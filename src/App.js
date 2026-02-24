@@ -13,7 +13,7 @@ function App() {
     borderRadius: "10px",
     padding: "20px",
     backgroundColor: "#f8f9fa",
-    width: "300px",
+    width: "600px",
     textAlign: "center"
   };
 
