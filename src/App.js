@@ -3,11 +3,9 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import profileImage from "./images/profile.jpg";
 
 function App() {
-  // Variables
   const personName = "Zayrah Zyrin";
   const description = "A passionate web developer who loves building React applications.";
 
-  // Internal CSS styling (JS object)
   const cardStyle = {
     border: "2px solid #0d6efd",
     borderRadius: "10px",
@@ -29,8 +27,6 @@ function App() {
           alt="Profile"
           className="img-fluid mb-3"
         />
-
-        {/* External Image */}
         <img
           src="https://cdn.dribbble.com/userupload/43340768/file/original-629646c382b9daaefa31d8ddad52b89a.png?resize=752x&vertical=center"
           alt="External"
